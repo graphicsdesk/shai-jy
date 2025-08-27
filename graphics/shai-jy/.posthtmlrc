@@ -1,0 +1,550 @@
+{
+  "plugins": {
+    "posthtml-include": {
+      "root": "./src"
+    },
+    "posthtml-expressions": {
+      "root": "./src/partials",
+      "locals": {
+        "top": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "More than two hours into the “Columbia in Crisis” congressional <a href=\"https://www.columbiaspectator.com/news/2024/04/21/columbia-in-crisis-shafik-testifies-before-congress-about-antisemitism-at-columbia/\">hearing</a> in April 2024, Representative Ilhan Omar (D-Minn.) lobbed one last question to then-University President Minouche Shafik before her five-minute questioning period ended."
+          },
+          {
+            "type": "text",
+            "value": "“Before I run out of time, I wanted to ask, what do your rules say about professors that harass students online, like Professor Shai Davidai has done and professors who directly attack you as the president, as a coward and a liar?” Omar said."
+          },
+          {
+            "type": "text",
+            "value": "“So as president, I’m used to being attacked,” Shafik responded. “But attacking our students is unacceptable, and in that case, we’ve had more than 50 complaints about that professor, and he’s currently under investigation for harassment and intimidation.”"
+          },
+          {
+            "type": "text",
+            "value": "Over a year later, a University official told<a href=\"https://www.columbiaspectator.com/news/2025/07/10/assistant-professor-shai-davidai-leaves-business-school-in-mutual-agreement-with-university/\"> Spectator</a> on July 9 that Davidai, an assistant professor, was departing the Business School in a mutual agreement with the University, now helmed by acting University President Claire Shipman, CC ’86, SIPA ’94. Since Shafik testified before Congress in April 2024, the investigation against Davidai shifted between multiple entities within and outside the University, deviated from procedures enshrined in institutional policy, and persisted for 17 months before ending abruptly with no determination or disciplinary action."
+          },
+          {
+            "type": "text",
+            "value": "Spectator spoke to four different complainants and reviewed dozens of emails and materials sent during the course of the University’s investigation into Davidai, parsing the prolonged timeline of the case and the circumstances of its termination."
+          },
+          {
+            "type": "text",
+            "value": "<b><i>An incomplete investigation</i></b>"
+          },
+          {
+            "type": "text",
+            "value": "On July 9, as news of his departure from the University began to <a href=\"https://www.columbiaspectator.com/news/2025/07/10/assistant-professor-shai-davidai-leaves-business-school-in-mutual-agreement-with-university/\">circulate</a>, Davidai <a href=\"https://x.com/ShaiDavidai/status/1942991751624450544\">posted</a> on his X account a screenshot of a letter signed by Laura Kirschstein, vice provost of the Office of Institutional Equity, which oversees the arbitration of discriminatory harassment reports at the University."
+          },
+          {
+            "type": "text",
+            "value": "“The Office of Institutional Equity (‘OIE’) commenced an investigation into allegations made against you on February 8, 2024,” the letter read. “On or about July 8, 2025, OIE closed its investigations relating to you without issuing any findings or conclusions of wrongdoing, and without imposing any discipline or penalty on you.”"
+          },
+          {
+            "type": "text",
+            "value": "“BOOM. (Please help me spread this.<a href=\"https://x.com/Columbia\"> @Columbia</a> tried to smear my name. I wouldn’t let them. Today, they finally admitted that I hadn’t done anything wrong.)” Davidai wrote."
+          },
+          {
+            "type": "text",
+            "value": "As of Wednesday, the post had over 580,00 views."
+          },
+          {
+            "type": "text",
+            "value": "In the hours after the post, students, some now graduated, who had filed reports against Davidai began to receive emails from the OIE."
+          },
+          {
+            "type": "text",
+            "value": "“As of July 8, 2025, Shai Davidai is no longer employed at the University. The OIE process has been terminated without any decision,” the letters read. “OIE policy allows for matters to close when an individual is no longer employed at the University.”"
+          },
+          {
+            "type": "text",
+            "value": "The <a href=\"https://institutionalequity.columbia.edu/sites/institutionalequity.columbia.edu/files/content/Documents/Policies/2025%20Anti-Discrimination%20and%20Discriminatory%20Harassment%20Policies%20%26%20Procedures%20for%20Faculty%20%26%20Staff%2008.04.25.pdf\">antidiscrimination policy for faculty and staff</a> allows investigations involving faculty to close if the professor leaves the University. A similar provision does not exist in the version of the <a href=\"https://institutionalequity.columbia.edu/sites/institutionalequity.columbia.edu/files/content/Documents/Policies/2025%20Anti-D%20%26%20DH%20Policy%20%26%20Procedures%20for%20Students%2008.04.25.pdf\">policy</a> that applies to investigations against students."
+          },
+          {
+            "type": "text",
+            "value": "In a July 15 meeting following Davidai’s departure, Maryam Alwan, GS ’25, who has been filing complaints against Davidai since October 2023, met with an OIE staff member to ask questions about the investigation’s conclusion. The OIE staff member confirmed that while letters sent to the complainants were drafted by the OIE, the letter sent to Davidai was drafted by external folks,” according to a recording of the conversation obtained by Spectator."
+          },
+          {
+            "type": "text",
+            "value": "In the screenshot of the OIE letter shared by Davidai on X, the word “institutional” is misspelled in the letterhead. Spectator obtained identical letters from three different complainants, all of which spell the word “institutional” correctly in the letterhead."
+          },
+          {
+            "type": "text",
+            "value": "According to a Columbia official, Davidai’s OIE letter was legitimate and the misspelling was a typo."
+          },
+          {
+            "type": "text",
+            "value": "“In this case, there wasn’t a determination made as to whether the responding party violated the policy,” the OIE staff member said in the recording, referring to Davidai. “There was no determination stating that he did not violate the policy. It wasn’t completed.”"
+          },
+          {
+            "type": "text",
+            "value": "Despite the lack of a determination in the investigation, Davidai continued to assert in subsequent <a href=\"https://x.com/ShaiDavidai/status/1944446713625723267\">social media posts</a>, <a href=\"https://www.jewishnews.co.uk/israeli-academic-leaves-columbia-university-after-investigation-clears-him-of-harassment/\">online interviews</a>, and a personal essay that he had been “cleared” of wrongdoing."
+          },
+          {
+            "type": "text",
+            "value": "In a July 15 essay for Tablet titled “<a href=\"https://www.tabletmag.com/sections/news/articles/leaving-columbia-shai-davidai\">Why I’m Leaving Columbia</a>,” Davidai wrote that the investigation was “closing with no findings of wrongdoing—HR-speak for ‘innocent.’”"
+          },
+          {
+            "type": "text",
+            "value": "In an <a href=\"https://www.timesofisrael.com/shai-davidai-outspoken-israeli-professor-at-columbia-leaves-the-university/\">interview</a> for a July 10 Times of Israel article following his departure, Davidai said that he told University officials, “There is no way that I’ll ever leave before they find me innocent.”"
+          },
+          {
+            "type": "text",
+            "value": "“Hypothetically, if I were to negotiate with Columbia, that would be a No. 1, non-negotiable issue,” Davidai added."
+          },
+          {
+            "type": "text",
+            "value": "When asked if the terms of his mutual agreement with the University included the termination of the OIE’s investigation, Davidai told Spectator that he could not comment on the University official’s statement."
+          },
+          {
+            "type": "text",
+            "value": "“What I can tell you is that I made it clear to the university that I would fight them tooth and nail to clear my name from all the baseless accusations,” Davidai wrote in a statement to Spectator."
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Continued complaints </i></b>"
+          },
+          {
+            "type": "text",
+            "value": "By the time the Office of Equal Opportunity and Affirmative Action—the now-defunct office that oversaw the University’s compliance with federal civil rights law—formally opened an investigation into Davidai on Feb. 16, 2024, several students had already been filing complaints against the professor for months."
+          },
+          {
+            "type": "text",
+            "value": "Maryam Iqbal, BC ’27, first reported Davidai after an Oct. 18, 2023, counterprotest during which he delivered a <a href=\"https://www.youtube.com/watch?v=uo7fdxrjMlc\">speech</a> describing pro-Palestinian student organizations at Columbia as “pro-terror.” The official X account of the State of Israel later <a href=\"https://www.columbiaspectator.com/news/2023/10/23/official-state-of-israel-calls-columbia-administrators-cowards-in-social-media-reposts-of-business-school-professors-speech/\">reposted</a> the video."
+          },
+          {
+            "type": "text",
+            "value": "On Jan. 16, 2024, Davidai <a href=\"https://x.com/ShaiDavidai/status/1747346477100191939\">posted</a> a link to an automated email campaign on X that urged the University to maintain the suspensions of the Columbia chapters of Students for Justice in Palestine and Jewish Voice for Peace, which had both been <a href=\"https://www.columbiaspectator.com/news/2023/11/10/columbia-suspends-sjp-and-jvp-following-unauthorized-thursday-walkout/\">suspended</a> in November 2023 following “unauthorized” demonstrations."
+          },
+          {
+            "type": "text",
+            "value": "In the email template, there were links to videos of Iqbal speaking about her pro-Palestinian activism. The text of the email misidentified Iqbal as Alwan, another pro-Palestinian student activist, and claimed Alwan was the leader of Columbia SJP."
+          },
+          {
+            "type": "text",
+            "value": "As of Wednesday, the post has over 115,000 views."
+          },
+          {
+            "type": "text",
+            "value": "“It really deeply impacted my entire life. I mean, I don’t think I would have been doxxed to the degree that I am today, if it weren’t for him,” Alwan told Spectator. “I was only ever put on Canary Mission after he went after me.”"
+          },
+          {
+            "type": "text",
+            "value": "Canary Mission is a website that seeks to document “individuals and organizations that promote hatred of the USA, Israel and Jews on North American college campuses and beyond” by posting the names, photos, and organizational affiliations of students and professors."
+          },
+          {
+            "type": "text",
+            "value": "In a February 2024 statement to Spectator, commenting on a letter drafted by students from the Society of Personality and Social Psychology <a href=\"https://www.columbiaspectator.com/news/2024/02/13/society-of-personality-and-social-psychology-students-submit-complaint-calling-to-sanction-business-school-professor-shai-davidai/\">calling</a> for him to be sanctioned for his social media activity, Davidai wrote that he had “never named a Columbia student” and “never targeted a Columbia student” in his posts."
+          },
+          {
+            "type": "text",
+            "value": "Several students told Spectator that after filing their initial complaints against Davidai, they continued to report the professor to the EOAA after he posted about them on social media."
+          },
+          {
+            "type": "text",
+            "value": "On Feb. 16, 2024, the EOAA notified students who had previously reported Davidai that the University was opening an investigation into him for alleged violations of EOAA policy. At least two complainants received letters, obtained by Spectator, that specified the possible violations were for “discriminatory harassment on the basis of natural origin/shared ancestry.”"
+          },
+          {
+            "type": "text",
+            "value": "In the letters, the EOAA established a tentative 120-day deadline for the investigation’s completion: June 15, 2024. While the timeframe for the investigation could be extended “at the request of the parties or the investigator(s) for good cause,” the EOAA was required to notify complainants in writing of the cause for the extension, according to the letters."
+          },
+          {
+            "type": "text",
+            "value": "As pro-Palestinian activism on campus propelled into the national spotlight, with <a href=\"https://www.columbiaspectator.com/news/2024/05/02/timeline-the-gaza-solidarity-encampment/\">encampments</a>, New York Police Department <a href=\"https://www.columbiaspectator.com/news/2024/04/30/nypd-sweeps-occupied-hamilton-hall-arrests-dozens/\">sweeps</a>, and the <a href=\"https://www.columbiaspectator.com/news/2024/04/30/dozens-occupy-hamilton-hall-as-pro-palestinian-protests-spread-across-campus/\">occupation</a> of Hamilton Hall, the Davidai investigation moved into a new phase. In April 2024, student complainants began receiving emails from lawyers employed at Sher Tremonte, a litigation firm commissioned by the University to investigate Davidai, asking to set up meetings to discuss their allegations against him."
+          },
+          {
+            "type": "text",
+            "value": "In an April 2024 email thread obtained by Spectator, an EOAA official declined to clarify why Sher Tremonte had been chosen to handle the investigation in an email to a complainant, but confirmed that Davidai’s lawyers did not have input in the selection."
+          },
+          {
+            "type": "text",
+            "value": "The University brought on Sher Tremonte investigators to complete a report that could be viewed by both complainants and respondents at the conclusion of the investigation, according to emails sent to complainants by investigators. As outlined in EOAA policy and procedures, the investigative report was meant to summarize the supporting evidence in the case and make “a determination as to whether, by a preponderance of evidence, it is more likely than not that the alleged conduct violated EOAA Policies & Procedures.”"
+          },
+          {
+            "type": "text",
+            "value": "Sher Tremonte did not respond to a request for comment."
+          },
+          {
+            "type": "text",
+            "value": "In an April 2024 email sent to a complainant, obtained by Spectator, outside investigators wrote that they were in the “fact gathering stage” of the investigation and echoed earlier commitments made by EOAA staff to provide updates every 30 days on the status of the investigation."
+          },
+          {
+            "type": "text",
+            "value": "Iqbal declined to meet with Sher Tremonte, she told Spectator, citing concerns regarding the University’s use of private investigators to <a href=\"https://www.columbiaspectator.com/news/2024/09/12/inside-columbias-surveillance-and-disciplinary-operation-for-student-protesters-3/\">investigate</a> pro-Palestinian student activists during the spring 2024 semester.  Other complainants had multiple meetings with outside investigators about Davidai throughout May and June 2024, giving personal testimonies and submitting folders of evidence, according to complainants. In a May 2024 email to a complaint, an outside investigator confirmed that the investigation had progressed to the “report drafting” phase."
+          },
+          {
+            "type": "text",
+            "value": "Even as outside investigators continued to collect evidence from complainants, the University was transferring the investigation to a new office. In summer 2024, Columbia <a href=\"https://www.columbiaspectator.com/news/2024/09/25/office-of-institutional-equity-announces-new-antidiscrimination-and-harassment-policy/\">established</a> the Office of Institutional Equity, which centralized the reporting of all forms of discrimination and discriminatory harassment at Columbia."
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Shifts in oversight</i></b><b> </b>"
+          },
+          {
+            "type": "text",
+            "value": "In an Aug. 23, 2024, <a href=\"https://president.columbia.edu/news/looking-ahead-new-academic-year\">email</a> to the Columbia community, then-interim University President Katrina Armstrong wrote that the creation of the OIE was part of “redoubling our commitment to addressing discrimination and harassment and the toll they take.”"
+          },
+          {
+            "type": "text",
+            "value": "“It will serve as a streamlined center with the express goal of ensuring that reports are handled in a fair and timely manner for all parties involved,” Armstrong wrote."
+          },
+          {
+            "type": "text",
+            "value": "Like the EOAA—which it replaced—the OIE mandates in its <a href=\"https://institutionalequity.columbia.edu/sites/institutionalequity.columbia.edu/files/content/Documents/Policies/2025%20Anti-Discrimination%20and%20Discriminatory%20Harassment%20Policies%20%26%20Procedures%20for%20Faculty%20%26%20Staff%2008.04.25.pdf\">antidiscrimination policy for faculty and staff</a> that all parties in an investigation involving a faculty member receive an initial update 60 days from the start of the investigation and regular updates every 30 days after."
+          },
+          {
+            "type": "text",
+            "value": "Because oversight of the case shifted between several entities, three complainants said they were continually asked to document and resend evidence, even after already submitting the same screenshots or emails to other investigators."
+          },
+          {
+            "type": "text",
+            "value": "“It became really frustrating towards the end, because I’m spending so much time and energy documenting for these people. I have a folder on my computer labeled harassment, and there is a sub-folder that says Shai Davidai,” Layla Saliba, SSW ’25, a complainant, said. “Going through and documenting and screenshotting his tweets about me, reporting those tweets to the school, saving the confirmation numbers, it was like I put in so much labor into this.”"
+          },
+          {
+            "type": "text",
+            "value": "As the EOAA’s 120-day deadline lapsed and the fall 2024 semester began, complainants pressed both outside investigators and the new OIE case managers for updates. In multiple emails obtained by Spectator, OIE staff members gave assurances that the investigative report would soon be completed."
+          },
+          {
+            "type": "text",
+            "value": "Four complainants said they did not receive regular updates regarding the status of the investigation, despite EOAA policies and procedures stipulating that all parties in an investigation receive an initial update within 60 days, and regular updates every 30 days after with a status update estimating the remaining duration of the investigation."
+          },
+          {
+            "type": "text",
+            "value": "A University spokesperson did not comment on the complainants’ claims that they did not receive regular updates throughout the investigation."
+          },
+          {
+            "type": "text",
+            "value": "“As you are aware, outside investigators are handling this matter and a report is forthcoming shortly,” an OIE official, wrote in a Sept. 9, 2024, email responding to Alwan’s request for a status update."
+          },
+          {
+            "type": "text",
+            "value": "In an Oct. 2, 2024, email to another complainant, an OIE staff member wrote that while they were not “directly involved” in the Davidai investigation, it was their understanding that “a determination in that matter is forthcoming shortly.”"
+          },
+          {
+            "type": "text",
+            "value": "The University did not comment when asked to confirm that an investigative report was completed in the Davidai investigation. In his Nov. 14, 2024, <a href=\"https://medium.com/@shaidavidai2023/want-to-know-what-its-like-being-investigated-by-columbia-university-for-speaking-up-against-3de499e87d65\">post</a> on Medium, Davidai wrote that his lawyers had been notified by a Sher Tremonte investigator that the report had been completed and sent to the EOAA."
+          },
+          {
+            "type": "text",
+            "value": "“It has been 60 days since we were told that. I haven’t heard anything since,” Davidai wrote in the post."
+          },
+          {
+            "type": "text",
+            "value": "In addition to the complainants, Davidai wrote in a statement to Spectator that he did not receive regular updates as a respondent in the investigation. In the same post, Davidai described the procedures in the investigation as “kafkaesque” and noted the frequent delays in updates about the case."
+          },
+          {
+            "type": "text",
+            "value": "“Throughout the entire investigation, the office of EOAA has failed to follow its own procedures, thus denying me the due process that I believe is required of a federally-funded university,” Davidai wrote."
+          },
+          {
+            "type": "text",
+            "value": "The investigation lasted 508 days, more than four times the established time frame laid out in both EOAA and OIE policy. Four complainants told Spectator that the EOAA did not provide an explanation for the delay outside of assurances that the report was forthcoming."
+          },
+          {
+            "type": "text",
+            "value": "In the meantime, Davidai’s comments became more personal. In 2025, he directly named Iqbal, and several other students, in posts referring to her as a “terrorist supporter” and a “pro-Hamas leader.” He also reposted footage of her at protests on campus and identified her as a leader of Columbia SJP."
+          },
+          {
+            "type": "text",
+            "value": "“I was just sent into loops of reporting over and over and because nobody took action against him early, it meant that he had complete impunity,” Iqbal told Spectator."
+          },
+          {
+            "type": "text",
+            "value": "The onus was on students to reach out to the office for updates on the status of the case. Students often received brief apologies, promises of imminent updates, or no response at all, complainants said. Spectator reviewed dozens of emails between complainants and University officials throughout the course of the investigation in which complainants invoked their right to regular updates, but received none from the University."
+          },
+          {
+            "type": "text",
+            "value": "“We and other complainants genuinely just thought that this case was not actually real and that there was no remedy for the harassment that we were facing,” Alwan told Spectator."
+          },
+          {
+            "type": "text",
+            "value": "A University spokesperson did not comment on the responses complainants said they received from the University."
+          },
+          {
+            "type": "text",
+            "value": "In the video of the July 15 meeting obtained by Spectator, an OIE staff member attributed the prolonged timeline of the investigation to the large volume of complaints against Davidai."
+          },
+          {
+            "type": "text",
+            "value": "“We don’t typically have large groups of complainants and respondents, the number of people in terms of complainants and witnesses, that we had in this particular case,” the OIE staffer said."
+          },
+          {
+            "type": "text",
+            "value": "Four complainants told Spectator that they never received an investigative report throughout the 17-month course of the investigation, or since its conclusion."
+          },
+          {
+            "type": "text",
+            "value": "“Remember when you said the report was ‘forthcoming shortly’ on September 9th?” Alwan wrote in a subsequent email to an OIE official on Feb. 5, 2025."
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Escalating impacts</i></b>"
+          },
+          {
+            "type": "text",
+            "value": "While communications stalled between complainants and the OIE, tensions intensified on campus as pro-Palestinian student protests and counterprotests continued into the 2025-26 academic year."
+          },
+          {
+            "type": "text",
+            "value": "On Oct. 16, 2024, the University temporarily <a href=\"https://www.columbiaspectator.com/news/2024/10/16/columbia-suspends-shai-davidais-campus-access-after-he-allegedly-harassed-and-intimidated-university-employees/\">banned</a> Davidai from the Morningside Heights campus after he posted videos of himself on X confronting Chief Operating Officer Cas Holloway and assistant director of Public Safety Bobby Lau during a pro-Palestinian <a href=\"https://www.columbiaspectator.com/news/2024/10/07/pro-palestinian-protesters-stage-walkout-on-low-steps-on-oct-7/\">walkout</a> on Oct. 7, 2024."
+          },
+          {
+            "type": "text",
+            "value": "In one <a href=\"https://x.com/ShaiDavidai/status/1843399007571423681\">video</a>, Davidai tells Holloway, “You are indifferent and you know what? Hatred happens when people like you are indifferent. You are the chief operating officer of Columbia. Do you realize that?”"
+          },
+          {
+            "type": "text",
+            "value": "In a statement to Spectator at the time, University spokesperson Millie Wert wrote that Davidai “repeatedly harassed and intimidated University employees in violation of University policy.” Wert added that Davidai would be allowed back on campus if he “undertakes appropriate training on our policies governing the behavior of our employees.”"
+          },
+          {
+            "type": "text",
+            "value": "The University never confirmed Davidai’s reinstatement, but neither his compensation status nor his ability to teach, advise, and conduct research were affected until the end of his employment."
+          },
+          {
+            "type": "text",
+            "value": "Several of the complainants in Davidai’s OIE investigation expressed frustration that this sanction—the most severe that the University took against Davidai during his employment—was specifically issued for his actions toward administrators."
+          },
+          {
+            "type": "text",
+            "value": "“They had absolutely no concern about him harassing students, that was never a factor,” Shay Orentlicher, CC ’26, a complainant in the Davidai investigation, said. “That was cute, that he could talk about us and treat us that way, like that day he physically blocked my path, and still it was how he treated the University employees that was the problem.”"
+          },
+          {
+            "type": "text",
+            "value": "While Davidai was physically restricted from campus, he continued to maintain an active presence on his social media accounts, where he frequently posted about protests on campus and reposted the X posts of pro-Palestinian student activists, adding critical comments."
+          },
+          {
+            "type": "text",
+            "value": "On his Instagram account, in a Dec. 9, 2024, <a href=\"https://www.instagram.com/jewhatedb/p/DDXYR2ZxOLD/?img_index=3\">collaboration</a> with the Jew Hate Database, the Israel War Room, #EndJewHatred, and We Are Tov Instagram accounts, Davidai posted a photo of Iqbal with the words “Anti-Jewish, Anti-America, Pro-Violence, Pro-Jihad.” The post identified her as a leader of Columbia SJP and Columbia University Apartheid Divest, two pro-Palestinian student organizations."
+          },
+          {
+            "type": "text",
+            "value": "Davidai wrote in a July 16 statement to Spectator that he has “never alleged that any student participated in terrorism, but have consistently stated - based on their own words and actions - that they support<b> </b>it.”"
+          },
+          {
+            "type": "text",
+            "value": "“I never harassed nor doxxed anyone from the university community, and I urge you to rely on the university’s actual definition of doxxing rather than on student activists’ ideologically motivated complaints,” Davidai wrote."
+          },
+          {
+            "type": "text",
+            "value": "According to the University’s anti-doxxing and online harassment <a href=\"https://www.columbiaspectator.com/news/2025/03/25/columbia-adopts-anti-doxxing-and-online-harassment-policy/\">policy</a>, which applies to incidents occurring after March 12, doxxing is the electronic or physical publication of an individual’s personal information, including contact information, location, and personally identifying images, which “intimidates, threatens or harasses the individual or encourages additional harassment.”"
+          },
+          {
+            "type": "text",
+            "value": "After the Dec. 9, 2024, post and several other social media posts in which Davidai identified her by name, Iqbal said that she received death threats and sexual violence threats in the comments of Davidai’s posts and from other online accounts."
+          },
+          {
+            "type": "text",
+            "value": "As the investigation continued without further updates, complainants continued to send the OIE screenshots of Davidai’s social media posts mentioning them as well as screenshots of the threats made against them by other accounts in the comments. In several email threads reviewed by Spectator, the complainants received no response."
+          },
+          {
+            "type": "text",
+            "value": "“It’s just been a lot of labor to put together all of this documentation of him saying absolutely horrific things nonstop for the last two years, and promises of follow-up that never actually happened,” Orentlicher said."
+          },
+          {
+            "type": "text",
+            "value": "Both Iqbal and Saliba requested that the OIE issue a directive barring Davidai from contacting the two following his posts about them. No contact directives prohibit direct contact between two parties, including through telephone, text messages, social media, or third parties. The OIE initially rejected both Iqbal and Saliba’s requests on the basis that social media posts about them did not constitute direct contact but eventually granted Saliba’s after she received an email from Davidai offering condolences on the passing of her grandmother."
+          },
+          {
+            "type": "text",
+            "value": "In an email exchange reviewed by Spectator, Saliba reported to the OIE that Davidai had violated her no contact directive after a Feb. 11 <a href=\"https://x.com/ShaiDavidai/status/1889397707598442822\">post</a> on X in which he reposted one of her posts and described her as a “supporter of Hamas” in the caption. The OIE responded that Davidai’s post did not violate the no contact directive as it did not constitute “a direct attempt to contact.”"
+          },
+          {
+            "type": "text",
+            "value": "“That being said, we understand this conduct is concerning and the University will follow up with Professor Davidai,” the OIE wrote."
+          },
+          {
+            "type": "text",
+            "value": "Saliba sent a subsequent email to the OIE on Feb. 12 noting that the terms of her no contact directive specifically included social media as a violation, with Davidai continuing to repost her posts despite her blocking him on multiple accounts. The OIE did not respond to the email, Saliba said."
+          },
+          {
+            "type": "text",
+            "value": "After a Feb. 25 email in which Saliba notified the OIE of another potential violation—Davidai <a href=\"https://x.com/ShaiDavidai/status/1893614536600494319\">reposting</a> her and referring to her as a “pro-Hamas” student in the caption—the OIE responded that “the University has communicated your concerns to Professor Davidai.”"
+          },
+          {
+            "type": "text",
+            "value": "The terms of Saliba’s no contact directive sent to her by the OIE on Feb. 7 stated that “either party may face disciplinary action if the no contact directive and/or the access restriction are violated.” Davidai did not appear to face formal sanctions as a result of his engagement with Saliba’s social media posts."
+          },
+          {
+            "type": "text",
+            "value": "Multiple complainants told Spectator that despite being largely online, Davidai’s actions have led to real world consequences for them. On her way to an internship that she had not publicly announced, Saliba said that someone who recognized her from a post on Davidai’s X account followed her. Alwan said that she dropped out of multiple classes due to the “emotional distress that [Davidai’s] harassment caused.”"
+          },
+          {
+            "type": "text",
+            "value": "“I just genuinely felt like I was always being watched, even though I was just a student trying to, like, raise awareness about the genocide of my people,” Alwan said. “He made me feel like I would be photographed if I was on campus or photographed if I was near a protest.”"
+          },
+          {
+            "type": "text",
+            "value": "Davidai wrote in a statement to Spectator that while he takes mental health issues seriously, “anything experienced” by a “member in their coordinated complaint campaign was self-inflicted.”"
+          },
+          {
+            "type": "text",
+            "value": "“All I ever did was amplify their public actions,” Davidai wrote. “Blaming me for any negative consequence they have experienced is like blaming a political commentator for political developments they comment on.”"
+          },
+          {
+            "type": "text",
+            "value": "Davidai’s social media activity was cast under a national spotlight after Immigration and Customs Enforcement agents <a href=\"https://www.columbiaspectator.com/news/2025/03/09/palestinian-activist-mahmoud-khalil-sipa-24-detained-by-immigration-and-customs-enforcement-lawyer-says/\">detained</a> Palestinian activist Mahmoud Khalil, SIPA ’24, on March 8. Two days before the detention, Davidai tagged Secretary of State Marco Rubio in an X <a href=\"https://x.com/ShaiDavidai/status/1897794236797378640\">post</a> which retweeted a <a href=\"https://x.com/Davidlederer6/status/1897781002954535091\">video</a> identifying Khalil at the March 5 occupation of the Milstein Center for Teaching and Learning."
+          },
+          {
+            "type": "text",
+            "value": "“Illegally taking over a college in which you are not even enrolled and distributing terrorist propaganda should be a deportable offense, no?” Davidai wrote in the post."
+          },
+          {
+            "type": "text",
+            "value": "Davidai wrote in a statement to Spectator that he “had nothing to do with Mr. Khalil’s legal problems.”"
+          },
+          {
+            "type": "text",
+            "value": "“Mr. Khalil’s illegal activity on the national stage, however, was the reason for his arrest” Davidai wrote."
+          },
+          {
+            "type": "text",
+            "value": "After the detentions of Khalil and <a href=\"https://www.columbiaspectator.com/news/2025/04/14/palestinian-activist-mohsen-mahdawi-gs-25-detained-by-ice-at-naturalization-appointment/\">Mohsen Mahdawi</a>, GS ’25, another prominent Palestinian activist who Davidai has characterized as “pro-Hamas” in social media <a href=\"https://x.com/ShaiDavidai/status/1917022194611179762\">posts</a>, complainants expressed concern in emails to OIE staff members that Davidai’s posts about them could contribute to similar legal consequences."
+          },
+          {
+            "type": "text",
+            "value": "On March 24, family members of individuals killed or kidnapped in Hamas’ Oct. 7, 2023, attack on Israel filed a <a href=\"https://www.columbiaspectator.com/news/2025/04/01/families-of-october-7-victims-claim-columbia-student-organizations-are-hamas-propaganda-arm-in-lawsuit/\">lawsuit</a> in the Southern District of New York accusing multiple pro-Palestinian organizations and activists, including Alwan, of “aiding and abetting Hamas’ continuing acts of international terrorism.”"
+          },
+          {
+            "type": "text",
+            "value": "The next day, Davidai wrote in a <a href=\"https://x.com/ShaiDavidai/status/1904657963249283279\">post</a> on X that the Columbia SJP Instagram account was reactivated four hours before the Oct. 7, 2023, Hamas attack on Israel. Davidai tagged the X accounts of the FBI and Department of Homeland Security."
+          },
+          {
+            "type": "text",
+            "value": "“Do you honestly not see the pattern occurring here?” Alwan wrote in a March 28 email to the OIE, notifying the office of Davidai’s March 25 <a href=\"https://x.com/ShaiDavidai/status/1904657963249283279\">post</a>. In a subsequent <a href=\"https://x.com/ShaiDavidai/status/1905751040584249595\">post</a> on March 29, Davidai identified Alwan as the leader of Columbia SJP, though Alwan told Spectator that she had already disaffiliated from the group by the time of the post."
+          },
+          {
+            "type": "text",
+            "value": "In an interview with Spectator, Alwan characterized the lawsuit as a SLAPP suit and said that the filing misidentified Iqbal as Alwan. Strategic Lawsuits Against Public Participation, or SLAPP, lawsuits are intended to censor or intimidate a defendant from exercising their free speech by burdening them with legal costs."
+          },
+          {
+            "type": "text",
+            "value": "Alwan told Spectator that Davidai was “amplifying the harassment that I was facing on Twitter and posting things insinuating that I was responsible for October 7, which is absolutely insane.”"
+          },
+          {
+            "type": "text",
+            "value": "In a March 28 email responding to Alwan reviewed by Spectator, an OIE staff member wrote that “the conduct you describe in your email does implicate University policies” and offered to meet with Alwan. However, Alwan told Spectator that after the meeting, the OIE staff member did not respond to her further inquiries about the state of the investigation or requests to meet with an OIE investigator involved in Davidai’s case."
+          },
+          {
+            "type": "text",
+            "value": "A University spokesperson did not comment on the OIE staff member’s response to the lawsuit."
+          },
+          {
+            "type": "text",
+            "value": "The OIE reached out to complainants in the last days of the spring 2025 semester following months without updates on the investigation, according to two complainants and emails obtained by Spectator. In a May 16 email, a Barnard administrator with the Office of Belonging & Inclusion told a complainant that their colleagues at the OIE were “wrapping up their investigation on the complaint that was filed against Shai Davidai.”"
+          },
+          {
+            "type": "text",
+            "value": "However, after the semester ended, communications between the OIE and complainants grew stagnant once again. On July 8, Alwan sent a final email to the OIE asking for an update on the status of the investigation."
+          },
+          {
+            "type": "text",
+            "value": "“So I am going to ask, yet again: are you going to belatedly investigate the students and faculty who have repeatedly targeted Palestinian students and advocated for our removal?” Alwan wrote. “Are you ever going to conclude your nearly two-year-long investigation into Shai Davidai’s harassment, which directly upended my entire life?”"
+          },
+          {
+            "type": "text",
+            "value": "An hour later, the OIE emailed back."
+          },
+          {
+            "type": "text",
+            "value": "“Thank you for your message. This is to acknowledge receipt of your emails sent on July 6 and July 8, 2025,” the email read."
+          },
+          {
+            "type": "text",
+            "value": "One day later, the University confirmed Davidai’s departure and the termination of the investigation."
+          },
+          {
+            "type": "text",
+            "value": "“The University thanks him for his service and wishes him the best in his future endeavors,” a University spokesperson wrote in a statement to Spectator."
+          },
+          {
+            "type": "text",
+            "value": "<b><i>A contested conclusion </i></b>"
+          },
+          {
+            "type": "text",
+            "value": "The prolonged duration of Davidai’s case not only exceeded the 120-day timeframe established by EOAA and OIE policy, but bore stark contrast to the OIE’s handling of other investigations throughout the past year."
+          },
+          {
+            "type": "text",
+            "value": "In February 2024, the same month that Davidai’s investigation was formally opened, the EOAA opened an investigation into Katherine Franke, BC ’81, then-professor of law, for a comment she made in a January 2024 Democracy Now! News interview."
+          },
+          {
+            "type": "text",
+            "value": "“So many of those Israeli students who come to the Columbia campus are coming right out of their military service and have been known to harass Palestinian and other students on our campus,” Franke said in the <a href=\"https://www.democracynow.org/2024/9/5/katherine_franke\">interview</a>."
+          },
+          {
+            "type": "text",
+            "value": "Like Davidai, Franke was investigated for alleged discriminatory harassment on the basis of natural origin and had her case overseen by an outside investigator. In November 2024, the OIE found that Franke violated Columbia’s antidiscrimination policies—a nine-month turnaround. After Franke <a href=\"https://www.columbiaspectator.com/news/2025/01/16/law-professor-katherine-franke-bc-81-departs-following-investigation-into-alleged-discriminatory-harassment/\">left</a> the University in January 2025, she <a href=\"https://www.columbiaspectator.com/news/2025/01/23/former-law-professor-katherine-franke-bc-81-files-grievance-against-office-of-institutional-equity/\">filed</a> a supplementary grievance with the University Senate requesting an investigation of the OIE."
+          },
+          {
+            "type": "text",
+            "value": "“In my view, the policies and practices of the Office of Institutional Equity demonstrate a pattern and practice of anti-Palestinian racism toward Columbia affiliates, a form of national origin discrimination,” Franke wrote in her grievance."
+          },
+          {
+            "type": "text",
+            "value": "In a statement to Spectator at the time, a University spokesperson wrote, “Columbia is committed to being a community that is welcoming to all and our policies prohibit discrimination and harassment.”"
+          },
+          {
+            "type": "text",
+            "value": "In their interviews with Spectator, several complainants said that even as they were asking the OIE for updates on the Davidai investigation, they were themselves being investigated for alleged discriminatory harassment related to participation in pro-Palestinian activism on campus. The OIE has investigated Alwan multiple times, including for allegedly <a href=\"https://www.columbiaspectator.com/news/2025/04/22/office-of-institutional-equity-investigates-palestinian-activists-following-spectator-op-ed/\">submitting</a> an <a href=\"https://www.columbiaspectator.com/opinion/2024/10/19/recentering-palestine-reclaiming-the-movement/\">op-ed</a> in Spectator on behalf of the Columbia Palestine Solidarity Coalition."
+          },
+          {
+            "type": "text",
+            "value": "“They have wrapped up most of these cases within the spring semester alone, because they sent out like this first wave of notices in January, early January 2025, and I believe that they ended up making their determinations in May for a lot of these cases. So that’s like a five-month turnaround,” Alwan said. “Meanwhile, for [the Davidai] case, they did not even bother to meet with the complainants, or at least they didn’t even bother to meet with me.”"
+          },
+          {
+            "type": "text",
+            "value": "A University spokesperson did not comment on the investigation’s length."
+          },
+          {
+            "type": "text",
+            "value": "Orentlicher, who is Jewish, was investigated by the OIE for discriminatory harassment on the basis of religion or national origin—specifically antisemitism—for allegedly controlling the Columbia JVP Instagram account. They said that the OIE held their transcript until the case was eventually dropped, disrupting their ability to apply for internships. They expressed frustration that the investigation against Davidai concluded without sanctions."
+          },
+          {
+            "type": "text",
+            "value": "“It makes me really mad to know that he’s just gonna get to keep living his life, that they found a way to conclude it in a way that doesn’t cause him harm or impact his career in any way,” Orentlicher said. “The suspicion that [the University] waited him out on purpose, makes me really angry that they knew that his harassment would continue and let it happen so that they could have this kind of fizzled-out conclusion, instead of actively protecting their students.”"
+          },
+          {
+            "type": "text",
+            "value": "After receiving news of Davidai’s departure and the investigation’s conclusion, several complainants said they no longer trusted the the OIE’s ability to justly handle discrimination against Palestinian and pro-Palestinian students. Their sentiments echoed pre–existing concerns reported in the <a href=\"https://www.columbia.edu/content/sites/default/files/content/Documents/Columbia-Student-Survey-Report-June-2025.pdf\">2023-24 Student Belonging and Exclusion Survey Report</a>, where only half of students stated that they believed the University would properly investigate reports of “hate-based issues or attacks,” a percentage that dropped to 30 percent among Jewish and Muslim students."
+          },
+          {
+            "type": "text",
+            "value": "Iqbal said that while several of her peers congratulated her after Davidai’s departure became public, she felt frustration at the outcome."
+          },
+          {
+            "type": "text",
+            "value": "“It doesn’t feel good, because they made us put so much energy into sending all this evidence against him, and even allied faculty and allied people in general would keep telling us, ‘Keep reporting, keep a paper trail, it’ll help you,’” Iqbal said. “And then it ends with me receiving a different letter.”"
+          },
+          {
+            "type": "text",
+            "value": "Saliba, who said she continues to receive online death threats as a result of Davidai’s <a href=\"https://x.com/ShaiDavidai/status/1955742061468246398\">posts</a> since her graduation from the School of Social Work in May, told Spectator that the conclusion of the investigation made her “worried about the future.”"
+          },
+          {
+            "type": "text",
+            "value": "“What kind of precedent does that set for your other employees that you’re allowed to make these kinds of comments about students and not really face any kind of consequences?” she asked."
+          },
+          {
+            "type": "text",
+            "value": "<i>Deputy News Editor Daksha Pillai can be contacted at </i><a href=\"mailto:daksha.pillai@columbiaspectator.com\"><i>daksha.pillai@columbiaspectator.com</i></a><i>.  Follow Spectator on X </i><a href=\"https://twitter.com/columbiaspec?lang=en\"><i>@ColumbiaSpec</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>. </i></b>"
+          }
+        ],
+        "headline": "Inside the inconclusive, 17-month-long investigation into former Business School professor Shai Davidai",
+        "dek": "Spectator spoke with four complainants and reviewed dozens of emails tracing the Office of Institutional Equity’s investigation of Davidai.",
+        "date": "August 27, 2025",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/daksha-pillai/\">Daksha Pillai</a>",
+        "cover_asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/3N3HOCDJBZHKDMYIQGG6T67GAE.png",
+        "cover_caption": "An inconclusive OIE investigation of Davidai was terminated on July 8 after he and the University agreed that he would leave his teaching position at the Business School. Illustration by Shanying Liu / Deputy Illustrations Editor",
+        "USE_NEWS_NAV": true,
+        "USE_EYE_NAV": false,
+        "USE_COVER_HED": true,
+        "IS_EMBED": false,
+        "DOC_URL": "https://docs.google.com/document/d/1MbZ7R3sFBZv4Sn_mAWdQ3WSZtHj6fazMqW8jvIjhvuI/edit?tab=t.0"
+      }
+    }
+  }
+}
